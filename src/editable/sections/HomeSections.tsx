@@ -146,7 +146,6 @@ export function EditableMagazineSplit({ primaryTask, primaryRoute, posts }: Home
             <Link key={post.id || post.slug} href={postHref(primaryTask, post, primaryRoute)} className="group overflow-hidden rounded-lg bg-white shadow-[0_12px_28px_rgba(8,38,59,.12)] transition hover:-translate-y-1">
               <div className="aspect-[16/9] overflow-hidden"><img src={getEditablePostImage(post)} alt={post.title} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" /></div>
               <div className="p-5">
-                <p className="text-sm text-[#314a58]">{post.publishedAt ? new Date(post.publishedAt).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }) : getEditableCategorySafe(post)}</p>
                 <h3 className="mt-4 line-clamp-3 text-base font-black leading-tight">{post.title}</h3>
                 <p className="mt-4 line-clamp-6 text-[15px] leading-6 text-[#314a58]">{getEditableExcerpt(post, 210)}</p>
               </div>
